@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 5px 30px lightgrey;
+            padding: 1%; 5%;
+            height: 11vh;
+        }
+        .logo h1 span{
+            color: green;
+            font-family: tahoma;
+        }
+        .logo h1{
+            font-family: tahoma;
+        }
+        .link a{
+            text-decoration: none;
+            text-align: center;
+            margin-left: 35px;
+            color: green;
+        }
+        .link a:hover{
+            color: rgb(0, 21, 128);
+            background-color: green;
+        }
+        .btn button{
+            color: white;
+            background-color: tomato;
+            border-color: none;
+            padding: 10px;
+            width: 80px;
+            border: none;
+            border-radius: 10px;
+        }
+        .btn button:nth-child(2){
+            background-color: aqua;
+        }
+        main{
+            background-image: url(bgme.jpg);
+        }
+        main h1{
+            text-align: center;
+            font-family: tahoma;
+            color: white;
+            padding: 40px;
+            font-size: 70px;
+            line-height: 70px;
+        }
+        main p{
+            text-align: center;
+            color: white;
+            font-family: tahoma;
+            font-size: 30px;
+            margin-top: 3px;
+            margin: 1%;
+        }
+        .learn{
+            text-align: center;
+        }
+        
+           
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h1>Card<span>Validity</span></h1>
+        </div>
+        <div class="link">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Validate Cards</a>
+            <a href="#">Buy Cards</a>
+        </div>
+        <div class="btn">
+            <button>Validate</button>
+            <button>Sign In</button>
+        </div>
+    </nav>
+    <main>
+        <h1>
+            Connect.Exchange <br> Succeed Together
+        </h1>
+        <p>Join agencies already unlocking the power of collaborative staffing - fill 
+            every shift, place every worker, and grow every day</p>
+            <button class="learn">Learn More</button>
+            <button class="read">Read More</button>
+    </main>
+</body>
+</html>

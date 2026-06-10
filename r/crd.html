@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Validity Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1% 5%;
+            box-shadow: 0px 5px 30px lightgray;
+            height: 10vh;
+        }
+        .logo h1{
+            color: green;
+            font-family: tahoma;
+        }
+        .logo h1 span{
+            color: black;
+        }
+        .link a{
+            margin-left: 30px;
+            text-decoration: none;
+            color: green;
+            }
+            .link a:hover{
+                padding: 6px;
+                background: lightgreen;
+                border-radius: 4px;
+            }
+            button{
+                padding: 10px;
+                background: dodgerblue;
+                color: white;
+                cursor: pointer;
+                font-weight: 900;
+                border: none;
+                border-radius: 10px;
+            }
+            button:nth-child(2){
+                background: tomato;
+            }
+            main{
+                padding: 10%;
+                background-image: url(bgme.jpg);
+                height: 40vh;
+            }
+            main h1{
+                font-family: tahoma;
+                font-size: 70px;
+                text-align: center;
+                color: white;
+                line-height: 70px;
+            }
+            main p{
+                text-align: center;
+                font-size: 30px;
+                margin-top: 3%;
+                color: whitesmoke;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .learn{
+                text-align: center;
+                margin-left: 350px;
+                margin-top: 40px;
+                background: tomato;
+            }
+            section{
+                padding: 5%;
+            }
+            section h1{
+                font-family: tahoma;
+                font-size: 60px;
+                color: #044D07;
+                text-align: center;
+            }
+            .father{
+                display:flex;
+                padding: 20px;
+                gap: 20px;
+            }
+            .child{
+                background: lightblue;
+                padding: 40px;
+                cursor: pointer;
+                box-shadow: 0 5px 20px lightgray;
+            }
+            .child:hover{
+                transform: scale(0.9);
+            }
+            footer{
+                display: flex;
+                padding: 6%;
+                gap: 60px;
+            }
+            .about{
+                flex: 3;
+            }
+            .direct{
+                flex: 1;
+            }
+            .direct2{
+                flex: 1;
+            }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h1>Card<span>Validity</span></h1>
+        </div>
+        <div class="link">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Validate Cards</a>
+            <a href="#">Buy Cards</a>
+        </div>
+        <div class="btn">
+            <button>Validate</button>
+            <button>Sign In</button>
+        </div>
+    </nav>
+    <main>
+        <h1>Connect.Exchange <br>Succeed Together</h1>
+        <p>Join agencies already unlocking the power of collaborative staffing - fill every
+            shift, place every worker, and grow every day</p>
+            <button class="learn">Learn More</button>
+            <button class="read">Read More</button>
+    </main>
+    <section>
+        <h1>Our Services</h1>
+        <div class="father">
+        <div class="child">
+          <i class="fa fa-globe fa-5x" aria-hidden="true"></i>
+            <h2>Website Design</h2>
+            <p>Learn how to build an amazing website in few days.
+                We build your website and it shows
+            </p>
+            <hr>
+            </div>
+            <div class="child">
+                 <i class="fa fa-universal-access fa-5x" aria-hidden="true"></i>
+
+            <h2>Mobile App Design</h2>
+            <p>Build your first digital app with ease, learn 
+                how to build mobile app with Dart and Flutter in 3 days
+            </p>
+            <hr>
+            </div>
+            <div class="child">
+                 <i class="fa fa-shop fa-5x" aria-hidden="true"></i>
+
+            <h2>AI Automation</h2>
+            <p>Automate your business with AI. Through this you convert AI to digital
+                employees. Learn, ReLearn and Excel
+            </p>
+            <hr>
+            </div>
+             <div class="child">
+                 <i class="fa fa-eye fa-5x" aria-hidden="true"></i>
+
+            <h2>Digital Marketing</h2>
+            <p>Learn how to give your company a visibility it needs. Advert your business
+                with google, linkedin and facebook.
+            </p>
+            <hr>
+            </div>
+            </div>
+    </section> 
+    <footer>
+        <div class="about">
+            <h4>MacTech Nigeria</h4>
+            <p>Best IT Institute in Nigeria Where Dream Transform into Tech Realities.
+                Choose from a variety of learning formats including in-person classes and
+                online courses
+            </p>
+        </div>
+        <div class="direct">
+            <ul>
+                <h4>Useful Links</h4>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+                <li>Product</li>
+                <li>Events</li>
+            </ul>
+        </div>
+        <div class="direct2">
+            <ul>
+                <h4>More Information</h4>
+                <li>Privacy Policy</li>
+                <li>FAQS</li>
+                <li>Contact</li>
+                <li>User Guidelines</li>
+                <li>Others</li>
+            </ul>
+
+        </div>
+    </footer>
+</body>
+</html>

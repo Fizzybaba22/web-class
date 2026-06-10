@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annimate Coffee Cup</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f5e6ca;
+            height: 100vh;
+        }
+        .container{
+            position: relative;
+        }
+        .cup{
+            position: relative;
+            width: 220px;
+            height: 180px;
+            background: white;
+            border-radius: 0 0 80px 80px;
+            box-shadow: 0 10px 10px rgb(99, 98, 98);
+        }
+        .cup::before{
+            content: "";
+            position: absolute;
+            width: 220px;
+            height: 40px;
+            background: #6f4e37;
+            border-radius: 50%;
+            top: -20px;
+        }
+        .handle{
+            position: absolute;
+            width: 70px;
+            height: 90px;
+            border: 12px solid #6f4e37;
+            border-radius: 0 50px 50px 0;
+            right: -45px;
+            top: 15px;
+            z-index: -1;
+             box-shadow: 0 10px 10px rgb(99, 98, 98);
+        }
+        .plate{
+            position: absolute;
+            width: 280px;
+            height: 80px;
+            border-radius: 50%;
+            background: white;
+            box-shadow: 0 10px 10px rgb(99, 98, 98);
+            left: -30px;
+            top: 120px;
+            z-index: -1111;
+        }
+        .steam{
+            position: absolute;
+            width: 6px;
+            height: 80px;
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.7);
+            top: -90px;
+            animation: steam 3s infinite;
+        }
+        .steam:nth-child(1){
+            left: 50px;
+        }
+        .steam:nth-child(2){
+            left: 100px;
+        }
+        .steam:nth-child(3){
+            left: 150px;
+        }
+        @keyframes steam{
+            0%{
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            50%{
+                opacity: 1;
+            }
+            100%{
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+        }
+
+    </style>
+</head>
+<body>
+   <div class="container">
+    <div class="steam"></div>
+    <div class="steam"></div>
+    <div class="steam"></div>
+    <div class="cup">
+    <div class="handle"></div>
+    </div>
+    <div class="plate"></div> 
+</body>
+</html>
